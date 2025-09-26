@@ -1,0 +1,57 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MyStore - Login / Sign up</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="auth-wrap">
+    <div class="card auth-card">
+      <div class="tab">
+        <button id="loginBtn" class="tab-btn active">Login</button>
+        <button id="signupBtn" class="tab-btn">Sign up</button>
+      </div>
+
+      <!-- LOGIN -->
+      <form id="loginForm" class="auth-form active" method="POST" action="login.php">
+        <h2>Login</h2>
+        <input type="text" name="username" placeholder="Username or email" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <button class="btn" type="submit">Login</button>
+        <div class="meta">
+          <a href="reset.html">Forgot password?</a>
+        </div>
+      </form>
+
+      <!-- SIGNUP -->
+      <form id="signupForm" class="auth-form" method="POST" action="signup.php">
+        <h2>Create account</h2>
+        <input type="text" name="name" placeholder="Full name" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="text" name="username" placeholder="Username" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <button class="btn" type="submit">Sign up</button>
+      </form>
+    </div>
+  </div>
+
+<script>
+  const loginBtn = document.getElementById('loginBtn');
+  const signupBtn = document.getElementById('signupBtn');
+  const loginForm = document.getElementById('loginForm');
+  const signupForm = document.getElementById('signupForm');
+
+  loginBtn.addEventListener('click', ()=> {
+    loginBtn.classList.add('active'); signupBtn.classList.remove('active');
+    loginForm.classList.add('active'); signupForm.classList.remove('active');
+  });
+  signupBtn.addEventListener('click', ()=> {
+    signupBtn.classList.add('active'); loginBtn.classList.remove('active');
+    signupForm.classList.add('active'); loginForm.classList.remove('active');
+  });
+</script>
+</body>
+</html>

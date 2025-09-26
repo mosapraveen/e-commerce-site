@@ -1,0 +1,33 @@
+/* styles.css - simple modern look */
+*{box-sizing:border-box}
+body{font-family:Inter, Arial, sans-serif;margin:0;background:#f3f4f6;color:#111}
+a{color:#2563eb;text-decoration:none}
+.auth-wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+.card{background:#fff;border-radius:12px;box-shadow:0 10px 30px rgba(2,6,23,0.08);padding:24px;max-width:480px;width:100%}
+.tab{display:flex;gap:8px;margin-bottom:12px}
+.tab-btn{flex:1;padding:10px;border-radius:8px;border:1px solid #e6e9ee;background:#fbfdff;cursor:pointer}
+.tab-btn.active{background:#2563eb;color:#fff;border-color:#2563eb}
+.auth-form{display:none}
+.auth-form.active{display:block}
+.auth-form h2{margin:6px 0 14px}
+.auth-form input{width:100%;padding:12px;border:1px solid #e6e9ee;border-radius:8px;margin:8px 0;font-size:15px}
+.btn{width:100%;padding:12px;border-radius:8px;border:none;background:#ff9900;color:#fff;font-weight:600;cursor:pointer;margin-top:8px}
+.meta{margin-top:10px;text-align:right;font-size:14px}
+.navbar{display:flex;align-items:center;justify-content:space-between;background:#2874f0;color:#fff;padding:14px 20px}
+.logo{font-weight:700;font-size:20px}
+.search-bar{width:48%;padding:10px;border-radius:6px;border:none}
+.product-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;padding:20px}
+.product-card{background:#fff;padding:12px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.06);text-align:center}
+.product-card img{height:140px;object-fit:contain;width:100%}
+.product-card h3{font-size:16px;margin:8px 0}
+.price{color:#b12704;font-weight:700;margin:8px 0}
+.small{font-size:13px;color:#666}
+.cart-list{max-width:960px;margin:20px auto;padding:0 16px}
+.cart-item{display:flex;gap:12px;align-items:center;padding:12px;background:#fff;border-radius:10px;margin-bottom:10px}
+.cart-item img{width:80px;height:80px;object-fit:contain}
+.qty{width:60px;padding:6px;border-radius:6px;border:1px solid #e6e9ee}
+.footer{padding:20px;text-align:center;color:#666}
+@media(max-width:720px){
+  .search-bar{width:40%}
+  .product-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+}
